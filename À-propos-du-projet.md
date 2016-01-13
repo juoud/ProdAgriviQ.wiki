@@ -1,3 +1,6 @@
-<h1>Bienvenue sur le page Wiki du projet ProdAgriviQ !</h1>
-Plateforme Web de valorisation des Produits Agricoles vivriers du Québec (ProdAgriviQ)
+<h2>Objectif du projet</h2>
+Le principal objectif de ce projet est d’offrir une vitrine gratuite pour la promotion de l’agriculture québécoise. Cette vitrine axée sur les technologies web permettra aux petits fermiers de la province de présenter les diverses variétés de leurs produits agricoles au monde entier. Elle offrira aussi sous certaines conditions des données textuelles et audiovisuelles à quelques administrations et communautés scientifiques et étudiantes.
 
+<h2>Portée du projet</h2>
+Désolé!<br /> 
+En cours ...
